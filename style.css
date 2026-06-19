@@ -1,0 +1,106 @@
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#eef2f7;
+    margin:0;
+    padding:0;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    color:#1877f2;
+    margin-bottom:30px;
+}
+
+#authSection,
+#appSection{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+input,textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    margin-top:10px;
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+textarea{
+    min-height:100px;
+    resize:none;
+}
+
+button{
+    background:#1877f2;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+}
+
+.post{
+    background:white;
+    margin-top:20px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+.post-header{
+    display:flex;
+    align-items:center;
+    margin-bottom:10px;
+}
+
+.avatar{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#1877f2;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    margin-right:10px;
+}
+
+.username{
+    font-weight:bold;
+    font-size:18px;
+}
+
+.comment{
+    background:#f3f5f7;
+    padding:8px;
+    border-radius:8px;
+    margin-top:5px;
+}
+
+.stats{
+    margin-top:10px;
+    color:#555;
+}
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}

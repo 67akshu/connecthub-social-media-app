@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Social Media App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🚀 ConnectHub</h1>
+    <p style="text-align:center;color:gray;">
+Connect, Share & Engage with your Community
+</p>
+
+    <div id="authSection">
+
+        <input id="username" placeholder="Enter Username">
+
+        <button onclick="login()">
+            Login / Register
+        </button>
+
+    </div>
+
+   <div id="appSection" style="display:none;">
+
+    <h2 id="welcome"></h2>
+
+    <textarea
+    id="postContent"
+    placeholder="What's on your mind?"></textarea>
+
+    <br>
+
+    <button onclick="createPost()">
+        Create Post
+    </button>
+
+    <button onclick="logout()">
+        Logout
+    </button>
+
+    <hr>
+
+    <h2>📰 Community Feed</h2>
+
+    <div id="posts"></div>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
